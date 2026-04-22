@@ -1,0 +1,30 @@
+{
+  "name": "matching-backend",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dimitrigoes-dotcom/matching-backend.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/dimitrigoes-dotcom/matching-backend/issues"
+  },
+  "homepage": "https://github.com/dimitrigoes-dotcom/matching-backend#readme",
+  "dependencies": {
+    "@sendgrid/mail": "^8.1.6",
+    "axios": "^1.15.2",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "joi": "^18.1.2",
+    "pg": "^8.20.0",
+    "uuid": "^14.0.0"
+  }
+}
